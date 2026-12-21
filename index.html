@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مراجعة إنجليزي - أول متوسط | Hamad & My House</title>
+<style>
+*{box-sizing:border-box} body{font-family:system-ui,Arial; margin:0; background:#f1f5f9; color:#111}
+header{background:#0f766e; color:#fff; padding:18px; text-align:center}
+header h1{margin:0; font-size:22px} header p{margin:6px 0 0; opacity:.9}
+.tabs{display:flex; gap:8px; padding:12px; background:#fff; position:sticky; top:0; z-index:10}
+.tabs button{flex:1; padding:14px; border:0; border-radius:12px; font-size:17px; font-weight:800; cursor:pointer; background:#e2e8f0}
+.tabs button.active{background:#0f766e; color:#fff}
+.wrap{max-width:900px; margin:auto; padding:12px 12px 40px}
+.card{background:#fff; border-radius:14px; padding:16px; margin:12px 0; box-shadow:0 2px 10px rgba(0,0,0,.06)}
+h2{margin:0 0 10px; color:#0f766e} h3{margin:14px 0 6px}
+table{width:100%; border-collapse:collapse; margin:8px 0} th,td{border:1px solid #e2e8f0; padding:8px; text-align:right; font-size:15px} th{background:#f0fdfa}
+.badge{display:inline-block; background:#fef3c7; padding:4px 10px; border-radius:20px; font-weight:700}
+.pic-grid{display:grid; grid-template-columns:1fr 1fr; gap:10px}
+.pic{border:2px solid #e2e8f0; border-radius:12px; padding:10px; text-align:center}
+.pic .emo{font-size:48px} .pic b{display:block; font-size:18px; margin-top:4px} .pic span{color:#475569}
+.q{border:1px solid #e2e8f0; border-radius:12px; padding:12px; margin:10px 0} .q p{font-weight:700; margin:0 0 8px}
+label{display:block; background:#f8fafc; padding:9px 10px; border-radius:10px; margin:5px 0; cursor:pointer}
+input[type=radio]{margin-left:8px}
+.btn{width:100%; padding:14px; border:0; border-radius:12px; background:#0f766e; color:#fff; font-size:18px; font-weight:800; cursor:pointer}
+.result{font-size:20px; font-weight:800; text-align:center; padding:14px; border-radius:12px; background:#ecfdf5; display:none}
+.correct{background:#dcfce7!important} .wrong{background:#fee2e2!important}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<header><h1>📚 مراجعة إنجليزي - أول متوسط - الفصل الأول</h1><p>من نفس نموذجك: Grammar + Orthography + Vocabulary + Reading Hamad + Writing My House | المجموع 39 درجة</p></header>
+<div class="tabs"><button id="t1" class="active" onclick="show('explain')">📖 تبويب الشرح</button><button id="t2" onclick="show('quiz')">📝 تبويب الاختبار المحاكي</button></div>
+<div class="wrap">
+<div id="explain">
+<div class="card"><h2>1️⃣ Grammar - القواعد (9 درجات)</h2>
+<table><tr><th>القاعدة</th><th>المثال من اختبارك</th><th>القاعدة الذهبية</th></tr>
+<tr><td><b>the / a / an</b></td><td>Look at <b>the</b> dinosaur</td><td>the = شي محدد، a = شي واحد غير محدد، an + حرف علة</td></tr>
+<tr><td><b>your</b></td><td>Is this <b>your</b> notebook?</td><td>your = لك / دفترك</td></tr>
+<tr><td><b>There is / There are</b></td><td><b>There is</b> a big vase</td><td>is + مفرد، are + جمع</td></tr>
+<tr><td><b>Does + have</b></td><td>Does Fahad <b>have</b> a big family?</td><td>مع Does نرجع الفعل لأصله: have مو has</td></tr>
+<tr><td><b>Present Continuous</b></td><td>Reem is <b>doing</b> her homework <b>now</b></td><td>now = is + فعل + ing</td></tr>
+<tr><td><b>Is / Am / Are</b></td><td><b>Is</b> Yousef from Saudi Arabia?</td><td>He/She/It = Is ، I = Am ، You/We/They = Are</td></tr>
+<tr><td><b>Directions</b></td><td>To get to bank, <b>go</b> straight</td><td>go straight = امش على طول</td></tr>
+<tr><td><b>Ordinal</b></td><td>Today is the <b>first</b> day</td><td>first = الأول، مو one</td></tr>
+<tr><td><b>Plural + two</b></td><td>Saad has two <b>brothers</b></td><td>two + جمع + s</td></tr>
+</table></div>
+<div class="card"><h2>2️⃣ Orthography - الإملاء (5 درجات)</h2>
+<table><tr><th>الكلمة</th><th>كيف تحفظها</th></tr>
+<tr><td><b>four</b></td><td>الفراغ حرف o</td></tr>
+<tr><td><b>painting</b></td><td>paint + ing</td></tr>
+<tr><td><b>afternoon</b></td><td>الفراغ حرف t</td></tr>
+<tr><td><b>closet</b></td><td>فيها s واحدة</td></tr>
+<tr><td><b>closed</b></td><td>الغلط clused ، الصح closed بحرف o</td></tr>
+</table></div>
+<div class="card"><h2>3️⃣ Vocabulary - الكلمات بالصور (9 درجات)</h2>
+<div class="pic-grid">
+<div class="pic"><div class="emo">🏝️</div><b>island</b><span>جزيرة</span></div>
+<div class="pic"><div class="emo">👩</div><b>sister</b><span>أخت</span></div>
+<div class="pic"><div class="emo">🗄️</div><b>cabinet</b><span>دولاب</span></div>
+<div class="pic"><div class="emo">📱</div><b>cell phone</b><span>جوال</span></div>
+<div class="pic"><div class="emo">🧺</div><b>laundry room</b><span>غرفة الغسيل</span></div>
+<div class="pic"><div class="emo">💎</div><b>diamond</b><span>ألماس</span></div>
+<div class="pic"><div class="emo">✏️</div><b>pencil</b><span>قلم رصاص</span></div>
+<div class="pic"><div class="emo">🏆</div><b>winner</b><span>الفائز</span></div>
+<div class="pic"><div class="emo">⌚</div><b>watch</b><span>ساعة يد</span></div>
+</div></div>
+<div class="card"><h2>4️⃣ Reading - Hamad</h2>
+<p>Hamad has a very big family. His father and mother are in Riyadh. He has three brothers and two sisters. His grandfather and grandmother live in a house with them. Hamad has one baby nephew. His aunt comes every Friday. The family eats lunch together. Hamad loves his big family very much.</p>
+<p><b>قاعدة:</b> إذا غيروا كلمة واحدة (Friday → Monday / lunch → dinner / Riyadh → Jeddah) الجواب False</p></div>
+<div class="card"><h2>5️⃣ Writing - My House</h2>
+<p>I live in a big house in Riyadh. My bedroom has a large <b>closet</b>. In the kitchen, we have a new <b>stove</b>. My mother likes our beautiful <b>yard</b>. We have a soft <b>sofa</b> in the living room. My brother plays games on his <b>laptop</b>. We wash clothes in the <b>washer</b>. Our house has a small <b>garage</b> for the car. The dining room has a large <b>table</b> for dinner.</p></div>
+<button class="btn" onclick="show('quiz')">ابدأ الاختبار المحاكي الآن ⬅️</button>
+</div>
+<div id="quiz" class="hidden">
+<div class="card"><h2>📝 اختبار محاكي - 40 سؤال</h2><p>جاوب وبعدين اضغط تصحيح</p>
+<div id="questions"></div>
+<button class="btn" onclick="check()">صحح لي ✅</button>
+<div id="res" class="result"></div>
+<button class="btn" style="background:#475569; margin-top:10px" onclick="location.reload()">إعادة الاختبار 🔄</button>
+</div>
+</div>
+</div>
+<script>
+function show(id){
+ document.getElementById('explain').classList.toggle('hidden', id!=='explain');
+ document.getElementById('quiz').classList.toggle('hidden', id!=='quiz');
+ document.getElementById('t1').classList.toggle('active', id==='explain');
+ document.getElementById('t2').classList.toggle('active', id==='quiz');
+ window.scrollTo
